@@ -1,0 +1,12 @@
+nom,valeur
+taux_apprentissage,0.002
+nb_pas,150
+neurones_cache,282
+gameplay_hd_petit,0
+pmc_essais_binaires,1
+cycle_tuning,90
+facteur_lr_pmc,1
+facteur_neurones_pmc,1.1
+facteur_nb_essais_pmc,1.4
+facteur_kmax_pmc,2
+nb_essais,10

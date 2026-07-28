@@ -1,0 +1,20 @@
+{
+  "classification_lineaire.taux_erreur": 0.0,
+  "classification_lineaire.precision": 1.0,
+  "classification_lineaire.nb_exemples": 100.0,
+  "msv.precision": 0.97,
+  "msv.taux_erreur": 0.03,
+  "msv.nb_exemples": 100.0,
+  "regression_lineaire.mse": 0.113307,
+  "regression_lineaire.nb_exemples": 100.0,
+  "pmc_tanh.precision_pmc": 1.0,
+  "pmc_tanh.nb_sorties": 1.0,
+  "pmc_tanh.nb_exemples": 100.0,
+  "rbf.precision": 1.0,
+  "rbf.K": 10.0,
+  "rbf.sigma": 1.0,
+  "rbf.nb_exemples": 100.0,
+  "algorithme_personnalise.precision": 1.0,
+  "algorithme_personnalise.k": 1.0,
+  "algorithme_personnalise.nb_exemples": 100.0
+}

@@ -1,0 +1,2302 @@
+{
+  "synthese": {
+    "nb_cas": 12,
+    "erreurs": [],
+    "cas": [
+      {
+        "numero": 1,
+        "identifiant": "cl_synth_simple",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 3.0,
+          "msv.precision": 1.0,
+          "msv.taux_erreur": 0.0,
+          "msv.nb_exemples": 3.0,
+          "regression_lineaire.mse": 4.45651e-12,
+          "regression_lineaire.nb_exemples": 3.0,
+          "pmc_tanh.precision_pmc": 1.0,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 3.0,
+          "rbf.precision": 1.0,
+          "rbf.K": 3.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 3.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 3.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\1\\graphiques\\cas_1_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\1\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\1",
+        "code_retour": 0
+      },
+      {
+        "numero": 2,
+        "identifiant": "cl_synth_multi",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 100.0,
+          "msv.precision": 0.97,
+          "msv.taux_erreur": 0.03,
+          "msv.nb_exemples": 100.0,
+          "regression_lineaire.mse": 0.113307,
+          "regression_lineaire.nb_exemples": 100.0,
+          "pmc_tanh.precision_pmc": 1.0,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 100.0,
+          "rbf.precision": 1.0,
+          "rbf.K": 10.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 100.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 100.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\2\\graphiques\\cas_2_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\2\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\2",
+        "code_retour": 0
+      },
+      {
+        "numero": 3,
+        "identifiant": "cl_synth_xor_classif",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.5,
+          "classification_lineaire.precision": 0.5,
+          "classification_lineaire.nb_exemples": 4.0,
+          "msv.precision": 0.5,
+          "msv.taux_erreur": 0.5,
+          "msv.nb_exemples": 4.0,
+          "regression_lineaire.mse": 1.0,
+          "regression_lineaire.nb_exemples": 4.0,
+          "pmc_tanh.precision_pmc": 1.0,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 4.0,
+          "rbf.precision": 1.0,
+          "rbf.K": 4.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 4.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 4.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\3\\graphiques\\cas_3_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\3\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\3",
+        "code_retour": 0
+      },
+      {
+        "numero": 4,
+        "identifiant": "pmc_xor",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.5,
+          "classification_lineaire.precision": 0.5,
+          "classification_lineaire.nb_exemples": 4.0,
+          "msv.precision": 0.5,
+          "msv.taux_erreur": 0.5,
+          "msv.nb_exemples": 4.0,
+          "regression_lineaire.mse": 0.25,
+          "regression_lineaire.nb_exemples": 4.0,
+          "pmc_tanh.precision_pmc": 1.0,
+          "pmc_tanh.nb_sorties": 2.0,
+          "pmc_tanh.nb_exemples": 4.0,
+          "rbf.precision": 1.0,
+          "rbf.K": 4.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 4.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 4.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\4\\graphiques\\cas_4_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\4\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\4",
+        "code_retour": 0
+      },
+      {
+        "numero": 5,
+        "identifiant": "cl_synth_cross",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.516,
+          "classification_lineaire.precision": 0.484,
+          "classification_lineaire.nb_exemples": 500.0,
+          "msv.precision": 0.594,
+          "msv.taux_erreur": 0.406,
+          "msv.nb_exemples": 500.0,
+          "regression_lineaire.mse": 0.970338,
+          "regression_lineaire.nb_exemples": 500.0,
+          "pmc_tanh.precision_pmc": 0.966,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 500.0,
+          "rbf.precision": 0.77,
+          "rbf.K": 10.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 500.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 500.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\5\\graphiques\\cas_5_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\5\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\5",
+        "code_retour": 0
+      },
+      {
+        "numero": 6,
+        "identifiant": "mc_lineaire",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 423.0,
+          "msv.precision": 0.992908,
+          "msv.taux_erreur": 0.0070922,
+          "msv.nb_exemples": 423.0,
+          "regression_lineaire.mse": 0.227093,
+          "regression_lineaire.nb_exemples": 423.0,
+          "pmc_tanh.precision_pmc": 1.0,
+          "pmc_tanh.nb_sorties": 3.0,
+          "pmc_tanh.nb_exemples": 423.0,
+          "rbf.precision": 1.0,
+          "rbf.K": 10.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 423.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 423.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\6\\graphiques\\cas_6_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\6\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\6",
+        "code_retour": 0
+      },
+      {
+        "numero": 7,
+        "identifiant": "mc_cross",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.534,
+          "classification_lineaire.precision": 0.466,
+          "classification_lineaire.nb_exemples": 1000.0,
+          "msv.precision": 0.759,
+          "msv.taux_erreur": 0.241,
+          "msv.nb_exemples": 1000.0,
+          "regression_lineaire.mse": 0.663512,
+          "regression_lineaire.nb_exemples": 1000.0,
+          "pmc_tanh.precision_pmc": 0.562,
+          "pmc_tanh.nb_sorties": 3.0,
+          "pmc_tanh.nb_exemples": 1000.0,
+          "rbf.precision": 0.494,
+          "rbf.K": 48.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 1000.0,
+          "algorithme_personnalise.precision": 1.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 1000.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\7\\graphiques\\cas_7_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\7\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\7",
+        "code_retour": 0
+      },
+      {
+        "numero": 8,
+        "identifiant": "reg_synth_lin1d",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 2.0,
+          "msv.precision": 1.0,
+          "msv.taux_erreur": 0.0,
+          "msv.nb_exemples": 2.0,
+          "regression_lineaire.mse": 3.284e-12,
+          "regression_lineaire.nb_exemples": 2.0,
+          "pmc_tanh.mse": 7.15364e-06,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 2.0,
+          "rbf.mse": 1.27191e-11,
+          "rbf.K": 2.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 2.0,
+          "algorithme_personnalise.mse": 0.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 2.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\8\\graphiques\\cas_8_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\8\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\8",
+        "code_retour": 0
+      },
+      {
+        "numero": 9,
+        "identifiant": "reg_synth_nonlin2d",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 3.0,
+          "msv.precision": 1.0,
+          "msv.taux_erreur": 0.0,
+          "msv.nb_exemples": 3.0,
+          "regression_lineaire.mse": 0.125,
+          "regression_lineaire.nb_exemples": 3.0,
+          "pmc_tanh.mse": 7.87433e-06,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 3.0,
+          "rbf.mse": 4.19966e-11,
+          "rbf.K": 3.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 3.0,
+          "algorithme_personnalise.mse": 0.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 3.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\9\\graphiques\\cas_9_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\9\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\9",
+        "code_retour": 0
+      },
+      {
+        "numero": 10,
+        "identifiant": "reg_synth_3dlin",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 3.0,
+          "msv.precision": 1.0,
+          "msv.taux_erreur": 0.0,
+          "msv.nb_exemples": 3.0,
+          "regression_lineaire.mse": 8.88929e-12,
+          "regression_lineaire.nb_exemples": 3.0,
+          "pmc_tanh.mse": 9.13045e-07,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 3.0,
+          "rbf.mse": 9.48097e-12,
+          "rbf.K": 3.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 3.0,
+          "algorithme_personnalise.mse": 0.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 3.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\10\\graphiques\\cas_10_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\10\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\10",
+        "code_retour": 0
+      },
+      {
+        "numero": 11,
+        "identifiant": "reg_synth_3dtricky",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.0,
+          "classification_lineaire.precision": 1.0,
+          "classification_lineaire.nb_exemples": 3.0,
+          "msv.precision": 1.0,
+          "msv.taux_erreur": 0.0,
+          "msv.nb_exemples": 3.0,
+          "regression_lineaire.mse": 3.66496e-12,
+          "regression_lineaire.nb_exemples": 3.0,
+          "pmc_tanh.mse": 5.09934e-06,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 3.0,
+          "rbf.mse": 1.0758e-11,
+          "rbf.K": 3.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 3.0,
+          "algorithme_personnalise.mse": 0.0,
+          "algorithme_personnalise.k": 1.0,
+          "algorithme_personnalise.nb_exemples": 3.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\11\\graphiques\\cas_11_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\11\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\11",
+        "code_retour": 0
+      },
+      {
+        "numero": 12,
+        "identifiant": "reg_synth_3dnonlin",
+        "metriques": {
+          "classification_lineaire.taux_erreur": 0.5,
+          "classification_lineaire.precision": 0.5,
+          "classification_lineaire.nb_exemples": 4.0,
+          "msv.precision": 0.5,
+          "msv.taux_erreur": 0.5,
+          "msv.nb_exemples": 4.0,
+          "regression_lineaire.mse": 2.25,
+          "regression_lineaire.nb_exemples": 4.0,
+          "pmc_tanh.mse": 6.82371e-06,
+          "pmc_tanh.nb_sorties": 1.0,
+          "pmc_tanh.nb_exemples": 4.0,
+          "rbf.mse": 0.00015387,
+          "rbf.K": 4.0,
+          "rbf.sigma": 1.0,
+          "rbf.nb_exemples": 4.0,
+          "algorithme_personnalise.mse": 4.11111,
+          "algorithme_personnalise.k": 3.0,
+          "algorithme_personnalise.nb_exemples": 4.0
+        },
+        "graphique_principal": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\12\\graphiques\\cas_12_msv.png",
+        "graphiques": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\12\\graphiques",
+        "dossier_sortie": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\12",
+        "code_retour": 0
+      }
+    ],
+    "index": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\cas de tests\\index_cas_de_tests.json",
+    "message": "Cas de tests terminés."
+  },
+  "controles": [
+    {
+      "cas": 1,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 1,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=4.45651e-12"
+    },
+    {
+      "cas": 1,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 1,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 1,
+      "algo": "classification_lineaire",
+      "libelle": "score élevé",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "msv",
+      "libelle": "score élevé",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "pmc_tanh",
+      "libelle": "score élevé",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "algorithme_personnalise",
+      "libelle": "score élevé",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 1,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "9/6 png"
+    },
+    {
+      "cas": 2,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 2,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.97"
+    },
+    {
+      "cas": 2,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.113307"
+    },
+    {
+      "cas": 2,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 2,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=100.0, attendu=100"
+    },
+    {
+      "cas": 2,
+      "algo": "classification_lineaire",
+      "libelle": "séparation linéaire",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "msv",
+      "libelle": "séparation linéaire",
+      "ok": true,
+      "detail": "precision=0.97"
+    },
+    {
+      "cas": 2,
+      "algo": "pmc_tanh",
+      "libelle": "séparation linéaire",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "rbf",
+      "libelle": "séparation linéaire",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "algorithme_personnalise",
+      "libelle": "séparation linéaire",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 2,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 3,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 3,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 3,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 3,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 3,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 3,
+      "algo": "msv",
+      "libelle": "XOR échec attendu",
+      "ok": true,
+      "detail": "msv=0.5"
+    },
+    {
+      "cas": 3,
+      "algo": "pmc_tanh",
+      "libelle": "PMC XOR",
+      "ok": true,
+      "detail": "pmc=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "algorithme_personnalise",
+      "libelle": "k-NN XOR",
+      "ok": true,
+      "detail": "knn=1.0"
+    },
+    {
+      "cas": 3,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 4,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 4,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 4,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 4,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.25"
+    },
+    {
+      "cas": 4,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 4,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 4,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 4,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 4,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 4,
+      "algo": "pmc_tanh",
+      "libelle": "PMC one-hot XOR",
+      "ok": true,
+      "detail": "pmc=1.0"
+    },
+    {
+      "cas": 4,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 5,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 5,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.484"
+    },
+    {
+      "cas": 5,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.594"
+    },
+    {
+      "cas": 5,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.970338"
+    },
+    {
+      "cas": 5,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=0.966"
+    },
+    {
+      "cas": 5,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.77"
+    },
+    {
+      "cas": 5,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 5,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 5,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=500.0, attendu=500"
+    },
+    {
+      "cas": 5,
+      "algo": "msv",
+      "libelle": "croix limite",
+      "ok": true,
+      "detail": "msv=0.594"
+    },
+    {
+      "cas": 5,
+      "algo": "pmc_tanh",
+      "libelle": "PMC croix",
+      "ok": true,
+      "detail": "pmc=0.966"
+    },
+    {
+      "cas": 5,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 6,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 6,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.992908"
+    },
+    {
+      "cas": 6,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.227093"
+    },
+    {
+      "cas": 6,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 6,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=423.0, attendu=423"
+    },
+    {
+      "cas": 6,
+      "algo": "pmc_tanh",
+      "libelle": "PMC 3 classes",
+      "ok": true,
+      "detail": "pmc=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "classification_lineaire",
+      "libelle": "linéaire 3 classes",
+      "ok": true,
+      "detail": "cl=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "algorithme_personnalise",
+      "libelle": "k-NN 3 classes",
+      "ok": true,
+      "detail": "knn=1.0"
+    },
+    {
+      "cas": 6,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "9/6 png"
+    },
+    {
+      "cas": 7,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 7,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.466"
+    },
+    {
+      "cas": 7,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.759"
+    },
+    {
+      "cas": 7,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.663512"
+    },
+    {
+      "cas": 7,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "pmc_tanh",
+      "libelle": "precision_pmc fini",
+      "ok": true,
+      "detail": "precision_pmc=0.562"
+    },
+    {
+      "cas": 7,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "rbf",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.494"
+    },
+    {
+      "cas": 7,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 7,
+      "algo": "algorithme_personnalise",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 7,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=1000.0, attendu=1000"
+    },
+    {
+      "cas": 7,
+      "algo": "pmc_tanh",
+      "libelle": "PMC multi-croix",
+      "ok": true,
+      "detail": "pmc=0.562"
+    },
+    {
+      "cas": 7,
+      "algo": "msv",
+      "libelle": "MSV multi-croix",
+      "ok": true,
+      "detail": "msv=0.759"
+    },
+    {
+      "cas": 7,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 8,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 8,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 8,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 8,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=3.284e-12"
+    },
+    {
+      "cas": 8,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "pmc_tanh",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=7.15364e-06"
+    },
+    {
+      "cas": 8,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "rbf",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=1.27191e-11"
+    },
+    {
+      "cas": 8,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 8,
+      "algo": "algorithme_personnalise",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 8,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=2.0, attendu=2"
+    },
+    {
+      "cas": 8,
+      "algo": "regression_lineaire",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=3.284e-12"
+    },
+    {
+      "cas": 8,
+      "algo": "pmc_tanh",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=7.15364e-06"
+    },
+    {
+      "cas": 8,
+      "algo": "rbf",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=1.27191e-11"
+    },
+    {
+      "cas": 8,
+      "algo": "algorithme_personnalise",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 8,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "7/6 png"
+    },
+    {
+      "cas": 9,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 9,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 9,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 9,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.125"
+    },
+    {
+      "cas": 9,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "pmc_tanh",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=7.87433e-06"
+    },
+    {
+      "cas": 9,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "rbf",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=4.19966e-11"
+    },
+    {
+      "cas": 9,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 9,
+      "algo": "algorithme_personnalise",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 9,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 9,
+      "algo": "regression_lineaire",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=0.125"
+    },
+    {
+      "cas": 9,
+      "algo": "pmc_tanh",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=7.87433e-06"
+    },
+    {
+      "cas": 9,
+      "algo": "rbf",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=4.19966e-11"
+    },
+    {
+      "cas": 9,
+      "algo": "algorithme_personnalise",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 9,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 10,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 10,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 10,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 10,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=8.88929e-12"
+    },
+    {
+      "cas": 10,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "pmc_tanh",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=9.13045e-07"
+    },
+    {
+      "cas": 10,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "rbf",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=9.48097e-12"
+    },
+    {
+      "cas": 10,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 10,
+      "algo": "algorithme_personnalise",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 10,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 10,
+      "algo": "regression_lineaire",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=8.88929e-12"
+    },
+    {
+      "cas": 10,
+      "algo": "pmc_tanh",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=9.13045e-07"
+    },
+    {
+      "cas": 10,
+      "algo": "rbf",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=9.48097e-12"
+    },
+    {
+      "cas": 10,
+      "algo": "algorithme_personnalise",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 10,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "9/6 png"
+    },
+    {
+      "cas": 11,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 11,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 11,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=1.0"
+    },
+    {
+      "cas": 11,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=3.66496e-12"
+    },
+    {
+      "cas": 11,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "pmc_tanh",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=5.09934e-06"
+    },
+    {
+      "cas": 11,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "rbf",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=1.0758e-11"
+    },
+    {
+      "cas": 11,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 11,
+      "algo": "algorithme_personnalise",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 11,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=3.0, attendu=3"
+    },
+    {
+      "cas": 11,
+      "algo": "regression_lineaire",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=3.66496e-12"
+    },
+    {
+      "cas": 11,
+      "algo": "pmc_tanh",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=5.09934e-06"
+    },
+    {
+      "cas": 11,
+      "algo": "rbf",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=1.0758e-11"
+    },
+    {
+      "cas": 11,
+      "algo": "algorithme_personnalise",
+      "libelle": "régression faible MSE",
+      "ok": true,
+      "detail": "mse=0.0"
+    },
+    {
+      "cas": 11,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    },
+    {
+      "cas": 12,
+      "algo": "*",
+      "libelle": "ml_runner",
+      "ok": true,
+      "detail": "code=0"
+    },
+    {
+      "cas": 12,
+      "algo": "classification_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "classification_lineaire_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "classification_lineaire",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 12,
+      "algo": "classification_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "msv",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "msv_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "msv",
+      "libelle": "precision fini",
+      "ok": true,
+      "detail": "precision=0.5"
+    },
+    {
+      "cas": 12,
+      "algo": "msv",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "regression_lineaire",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "regression_lineaire_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "regression_lineaire",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=2.25"
+    },
+    {
+      "cas": 12,
+      "algo": "regression_lineaire",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "pmc_tanh",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "pmc_tanh_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "pmc_tanh",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=6.82371e-06"
+    },
+    {
+      "cas": 12,
+      "algo": "pmc_tanh",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "rbf",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "rbf_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "rbf",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=0.00015387"
+    },
+    {
+      "cas": 12,
+      "algo": "rbf",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "algorithme_personnalise",
+      "libelle": "fichier métriques",
+      "ok": true,
+      "detail": "algorithme_personnalise_metrics.csv"
+    },
+    {
+      "cas": 12,
+      "algo": "algorithme_personnalise",
+      "libelle": "mse fini",
+      "ok": true,
+      "detail": "mse=4.11111"
+    },
+    {
+      "cas": 12,
+      "algo": "algorithme_personnalise",
+      "libelle": "nb_exemples cohérent",
+      "ok": true,
+      "detail": "csv=4.0, attendu=4"
+    },
+    {
+      "cas": 12,
+      "algo": "regression_lineaire",
+      "libelle": "échec linéaire attendu",
+      "ok": true,
+      "detail": "mse=2.25"
+    },
+    {
+      "cas": 12,
+      "algo": "pmc_tanh",
+      "libelle": "PMC non-linéaire",
+      "ok": true,
+      "detail": "mse=6.82371e-06"
+    },
+    {
+      "cas": 12,
+      "algo": "rbf",
+      "libelle": "RBF non-linéaire",
+      "ok": true,
+      "detail": "mse=0.00015387"
+    },
+    {
+      "cas": 12,
+      "algo": "*",
+      "libelle": "graphiques",
+      "ok": true,
+      "detail": "6/6 png"
+    }
+  ],
+  "nb_echecs": 0
+}

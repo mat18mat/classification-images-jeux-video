@@ -1,0 +1,166 @@
+# =============================================================================
+# Projet Annuel 3 — livrable syllabus (code sources uniquement)
+#
+# VERSIONNÉ (ne pas ignorer) :
+#   client/           client lourd PyQt5
+#   cpp_lib/          algorithmes C++ (sources + Makefile, pas les .exe)
+#   cpp-python/       pont Python↔C++ (scripts .py, LISEZMOI ; pas les sorties)
+#   api/              bibliothèque Python (services, pont C++, REST, images)
+#   notebooks/        démonstration Jupyter interactive
+#   docs/             rapport et documentation
+#   rapports/         exports de présentation (Word, synthèses)
+#   datasets/cas de tests/*.csv, chemins_jeux.txt
+#   datasets/sujet/   scripts vectorisation + structure collecte
+#   algorithmes/      config algorithme personnalisé
+#   requirements*.txt, README.md, lancer_api.py
+# =============================================================================
+
+# --- Environnement local / IDE ---
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.clangd
+
+# --- Document école (fourni par l'enseignant, pas dans le dépôt groupe) ---
+SyllabusDuProjet.pdf
+
+# --- Outillage développement ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# requirements-dev.txt versionné (pytest, ruff…)
+
+# --- Bytecode / artefacts Python ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+dist/
+/build/
+cpp-python/build/
+
+# --- Extension Cython optionnelle (régénérable) ---
+cpp-python/ml_core.cpp
+cpp-python/ml_core.*.cpp
+cpp-python/*.pyd
+
+# --- Compilation C++ : sources OUI, binaires et .o NON ---
+cpp_lib/build/*.o
+cpp_lib/build/*.obj
+cpp_lib/build/*.a
+cpp_lib/build/*.exe
+cpp_lib/build/run_ml*
+cpp_lib/build/ml_*
+cpp_lib/build/cpp-python/
+!cpp_lib/build/Makefile
+
+cpp_lib/src/*.py
+cpp_lib/src/*.psu
+
+# --- Sorties ML régénérables (ml_runner, client, notebook) ---
+cpp-python/resultats/**
+cpp-python/rapports/**
+cpp-python/graphiques/*.png
+cpp-python/graphiques/**/*.png
+
+# --- Cas de tests : CSV sources OUI ; dossiers de sortie par cas NON ---
+datasets/cas de tests/[0-9]*/
+datasets/cas de tests/[0-9][0-9]*/
+datasets/cas de tests/index_cas_de_tests.json
+
+# --- Gameplay : scripts et structure OUI ; artefacts pipeline NON ---
+datasets/brute/vecteurs/
+datasets/brute/fusion_genre.csv
+datasets/brute/fusion_mode.csv
+datasets/brute/chemins_jeux.txt
+datasets/brute/indices_train.npy
+datasets/brute/indices_test.npy
+datasets/brute/.resolution_active
+datasets/sujet/brute/fusion_genre.csv
+datasets/sujet/brute/fusion_mode.csv
+datasets/sujet/brute/chemins_jeux.txt
+datasets/sujet/brute/indices_train.npy
+datasets/sujet/brute/indices_test.npy
+datasets/sujet/brute/.resolution_active
+datasets/sujet/brute/_images_traitees/
+datasets/sujet/brute/vecteurs/
+datasets/sujet/graphiques/
+
+datasets/sujet/brute/X.npy
+datasets/sujet/brute/y_genre.npy
+datasets/sujet/brute/y_mode.npy
+
+# --- Jupyter checkpoints ---
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# --- Archives / logs locaux ---
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.log
+
+# --- Placeholder vide ---
+api/routes/
+
+# =============================================================================
+# Dossiers livrables — fichiers à ne PAS versionner (dans client/, cpp_lib/,
+# cpp-python/, docs/, rapports/, notebooks/)
+# =============================================================================
+
+# client/ — bytecode local
+client/**/__pycache__/
+client/**/*.pyc
+
+# cpp_lib/ — tout sauf sources, headers et Makefile
+cpp_lib/build/**
+!cpp_lib/build/Makefile
+cpp_lib/**/*.user
+cpp_lib/**/*.suo
+cpp_lib/**/CMakeCache.txt
+cpp_lib/**/compile_commands.json
+
+# cpp-python/ — scripts .py OUI ; sorties d'exécution NON
+cpp-python/resultats/
+cpp-python/rapports/
+cpp-python/graphiques/**/*.png
+cpp-python/graphiques/**/*.jpg
+cpp-python/graphiques/**/*.jpeg
+cpp-python/graphiques/__pycache__/
+cpp-python/outils/__pycache__/
+cpp-python/ml_core*.pyd
+cpp-python/*.pyd
+cpp-python/build/
+
+# docs/ — exports Word/PDF locaux volumineux ; les .md et README restent versionnés
+docs/*.docx
+docs/*.pdf
+!docs/README.md
+!docs/*.md
+
+# rapports/ — livrables de soutenance locaux ; structure README + markdown OK
+rapports/**/*.docx
+rapports/**/*.pdf
+rapports/**/*.pptx
+!rapports/README.md
+!rapports/**/*.md
+
+# notebooks/ — checkpoints et exports HTML
+notebooks/.ipynb_checkpoints/
+notebooks/**/.ipynb_checkpoints/
+notebooks/**/*.html
+notebooks/**/*_files/
+

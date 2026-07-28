@@ -1,0 +1,20 @@
+{
+  "cycle": 35,
+  "facteur_lambda_l2": 1.0,
+  "facteur_lambda_msv": 1.0,
+  "facteur_sigma_rbf": 3.0,
+  "facteur_k_rbf": 2.5,
+  "rbf_normalisation_l2": true,
+  "linear_normalisation_l2": false,
+  "pmc_essais_binaires": true,
+  "k_knn_force": 0,
+  "desactiver_norm_knn": false,
+  "facteur_lr_pmc": 1.0,
+  "facteur_neurones_pmc": 0.5,
+  "facteur_nb_essais_pmc": 1.0,
+  "facteur_kmax_pmc": 0.15,
+  "graine": 42,
+  "fraction": 0.8,
+  "exploration_idx": 33,
+  "stagnation_mode": 0
+}

@@ -1,0 +1,347 @@
+{
+  "type_phase": "pilote_baseline",
+  "date_iso": "2026-07-12T17:47:15",
+  "fraction_pilot_demandee": 0.1,
+  "avertissement_global": "Pilote 64×64 incomplet (5/6 runs). Manquant : mode / PMC tanh. L'entraînement PMC tanh en 64×64 a dépassé un temps acceptable (plus d'une heure pour un seul run sur le sous-ensemble pilote), ce qui rend la comparaison 32 vs 64 peu praticable à cette échelle.",
+  "recommandation_resolution": 32,
+  "justification": "Nous retenons la résolution 32×32 pour la suite. Le pilote 64×64 n'a pas pu être mené à terme dans un délai raisonnable : chaque vecteur compte 12 288 features (contre 3 072 en 32×32) et l'entraînement PMC tanh y est nettement plus lent. Les six runs 32×32 ont été réalisés intégralement ; en 64×64, un run PMC tanh seul a nécessité plus d'une heure et le dernier modèle (PMC tanh, mode) n'a pas été terminé. Nous poursuivrons donc l'entraînement complet sur 80 % du dataset en 32×32.",
+  "pilote_64_incomplet": true,
+  "runs_attendus_64": 8,
+  "runs_realises_64": 5,
+  "runs_manquants_64": [
+    {
+      "cible": "genre",
+      "prefixe": "algorithme_personnalise",
+      "algorithme": "k-NN (groupe)"
+    },
+    {
+      "cible": "mode",
+      "prefixe": "algorithme_personnalise",
+      "algorithme": "k-NN (groupe)"
+    },
+    {
+      "cible": "mode",
+      "prefixe": "pmc_tanh",
+      "algorithme": "PMC tanh"
+    }
+  ],
+  "note_duree_64": "Pilote 64×64 incomplet (5/8 runs). Manquant : genre / k-NN (groupe), mode / k-NN (groupe), mode / PMC tanh. L'entraînement PMC tanh en 64×64 a dépassé un temps acceptable (plus d'une heure pour un seul run sur le sous-ensemble pilote), ce qui rend la comparaison 32 vs 64 peu praticable à cette échelle.",
+  "resolutions": [
+    {
+      "resolution": 32,
+      "partition": {
+        "nb_total": 40,
+        "nb_pool_pilot": 40,
+        "nb_train": 40,
+        "nb_test": 0,
+        "fraction_pilot_demandee": 0.1,
+        "fraction_pilot_effective": 1.0,
+        "pilote_integral": true,
+        "avertissement": ""
+      },
+      "runs": [
+        {
+          "resolution": 32,
+          "cible": "genre",
+          "algorithme": "Classification linéaire",
+          "prefixe": "classification_lineaire",
+          "run_id": "20260709_155246_genre_classification_lineaire",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_155246_genre_classification_lineaire",
+          "code_retour": 0,
+          "metriques_train": {
+            "taux_erreur": 0.0,
+            "precision": 1.0
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 84,
+            "perte": 0.0,
+            "nb_etapes": 120,
+            "valeur_aux": 0.0557689,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "genre",
+          "algorithme": "SVM (MSV)",
+          "prefixe": "msv",
+          "run_id": "20260709_155316_genre_msv",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_155316_genre_msv",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 1.0,
+            "taux_erreur": 0.0
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 53,
+            "perte": 0.0,
+            "nb_etapes": 8000,
+            "valeur_aux": 0.162222,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "genre",
+          "algorithme": "PMC tanh",
+          "prefixe": "pmc_tanh",
+          "run_id": "20260709_160334_genre_pmc_tanh",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_160334_genre_pmc_tanh",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 0.444444
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 1,
+            "perte": 182.482,
+            "nb_etapes": 15000,
+            "valeur_aux": 0.445515,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "mode",
+          "algorithme": "Classification linéaire",
+          "prefixe": "classification_lineaire",
+          "run_id": "20260709_160337_mode_classification_lineaire",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_160337_mode_classification_lineaire",
+          "code_retour": 0,
+          "metriques_train": {
+            "taux_erreur": 0.0,
+            "precision": 1.0
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 86,
+            "perte": 0.0,
+            "nb_etapes": 120,
+            "valeur_aux": 0.0445033,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "mode",
+          "algorithme": "SVM (MSV)",
+          "prefixe": "msv",
+          "run_id": "20260709_160404_mode_msv",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_160404_mode_msv",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 1.0,
+            "taux_erreur": 0.0
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 24,
+            "perte": 0.0,
+            "nb_etapes": 8000,
+            "valeur_aux": 0.17901,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "mode",
+          "algorithme": "PMC tanh",
+          "prefixe": "pmc_tanh",
+          "run_id": "20260709_161401_mode_pmc_tanh",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_161401_mode_pmc_tanh",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 0.611111
+          },
+          "metriques_test": {},
+          "meilleur_essai": {
+            "etape": 1,
+            "perte": 588.633,
+            "nb_etapes": 15000,
+            "valeur_aux": 0.249964,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "genre",
+          "algorithme": "k-NN (groupe)",
+          "prefixe": "algorithme_personnalise",
+          "run_id": "20260712_174713_genre_algorithme_personnalise",
+          "dossier_run": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\sujet\\runs\\20260712_174713_genre_algorithme_personnalise",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 1.0,
+            "k": 1.0,
+            "nb_exemples": 40.0
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 1,
+            "perte": 0.0,
+            "nb_etapes": 5,
+            "valeur_aux": 0.0,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 32,
+          "cible": "mode",
+          "algorithme": "k-NN (groupe)",
+          "prefixe": "algorithme_personnalise",
+          "run_id": "20260712_174714_mode_algorithme_personnalise",
+          "dossier_run": "C:\\Users\\axelj\\Downloads\\clean\\datasets\\sujet\\runs\\20260712_174714_mode_algorithme_personnalise",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 1.0,
+            "k": 1.0,
+            "nb_exemples": 40.0
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 1,
+            "perte": 0.5,
+            "nb_etapes": 5,
+            "valeur_aux": 0.0,
+            "nom_aux": "deplacement_poids"
+          }
+        }
+      ]
+    },
+    {
+      "resolution": 64,
+      "partition": {
+        "nb_total": 40,
+        "nb_pool_pilot": 40,
+        "nb_train": 40,
+        "nb_test": 0,
+        "fraction_pilot_demandee": 0.1,
+        "fraction_pilot_effective": 1.0,
+        "pilote_integral": true,
+        "avertissement": ""
+      },
+      "runs": [
+        {
+          "resolution": 64,
+          "cible": "genre",
+          "algorithme": "Classification linéaire",
+          "prefixe": "classification_lineaire",
+          "run_id": "20260709_132551_genre_classification_lineaire",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_132551_genre_classification_lineaire",
+          "code_retour": 0,
+          "metriques_train": {
+            "taux_erreur": 0.0,
+            "precision": 1.0
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 37,
+            "perte": 0.0,
+            "nb_etapes": 120,
+            "valeur_aux": 0.117045,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 64,
+          "cible": "genre",
+          "algorithme": "SVM (MSV)",
+          "prefixe": "msv",
+          "run_id": "20260709_132730_genre_msv",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_132730_genre_msv",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 0.930556,
+            "taux_erreur": 0.0694444
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 35,
+            "perte": 0.0,
+            "nb_etapes": 8000,
+            "valeur_aux": 0.339013,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 64,
+          "cible": "genre",
+          "algorithme": "PMC tanh",
+          "prefixe": "pmc_tanh",
+          "run_id": "20260709_144412_genre_pmc_tanh",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_144412_genre_pmc_tanh",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 0.444444
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 1,
+            "perte": 84.1456,
+            "nb_etapes": 15000,
+            "valeur_aux": 0.304193,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 64,
+          "cible": "mode",
+          "algorithme": "Classification linéaire",
+          "prefixe": "classification_lineaire",
+          "run_id": "20260709_144419_mode_classification_lineaire",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_144419_mode_classification_lineaire",
+          "code_retour": 0,
+          "metriques_train": {
+            "taux_erreur": 0.0,
+            "precision": 1.0
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 77,
+            "perte": 0.0,
+            "nb_etapes": 120,
+            "valeur_aux": 0.0818821,
+            "nom_aux": "deplacement_poids"
+          }
+        },
+        {
+          "resolution": 64,
+          "cible": "mode",
+          "algorithme": "SVM (MSV)",
+          "prefixe": "msv",
+          "run_id": "20260709_144604_mode_msv",
+          "dossier_run": "C:\\Users\\axejosse\\Desktop\\PA 3\\Erratum Rendu 2\\datasets\\sujet\\runs\\20260709_144604_mode_msv",
+          "code_retour": 0,
+          "metriques_train": {
+            "precision": 1.0,
+            "taux_erreur": 0.0
+          },
+          "metriques_test": {
+            "precision_globale": 0.0
+          },
+          "meilleur_essai": {
+            "etape": 19,
+            "perte": 0.0,
+            "nb_etapes": 8000,
+            "valeur_aux": 0.214276,
+            "nom_aux": "deplacement_poids"
+          }
+        }
+      ]
+    }
+  ]
+}

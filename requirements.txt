@@ -1,0 +1,8 @@
+# Dépendances communes (api, scripts, cpp-python)
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+Pillow>=10.0
+# Liaison C++ / Python (module cpp-python/ml_core)
+cython>=3.0
+setuptools>=65

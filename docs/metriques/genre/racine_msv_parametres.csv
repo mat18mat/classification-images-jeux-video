@@ -1,0 +1,6 @@
+nom,valeur
+taux,0.01
+C,1
+lambda,1.80422e-05
+nb_epochs,1200
+normalisation_l2,0
